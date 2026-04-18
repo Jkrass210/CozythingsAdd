@@ -1,0 +1,17 @@
+.wrapper-swiper-detail-card {
+
+}
+
+.swiper-detail-card {
+  overflow: hidden;
+  .swiper-slide {
+    height: auto;
+    box-sizing: border-box;
+    &.swiper-slide-active {
+      z-index: 2;
+    }
+    &.js-trigger-gallery {
+      cursor: pointer;
+    }
+  }
+}

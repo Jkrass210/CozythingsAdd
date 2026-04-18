@@ -1,0 +1,15 @@
+.icon {
+  width: 24px;
+  height: 24px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all .25s linear;
+  svg {
+    width: 100%;
+    height: 100%;
+    fill: currentColor;
+    transition: all .25s linear;
+    display: block;
+  }
+}

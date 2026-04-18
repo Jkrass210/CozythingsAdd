@@ -1,0 +1,146 @@
+.detail-card {
+  position: relative;
+  .detail-card__box-swiper {
+    position: absolute;
+    width: 444px;
+    max-width: 100%;
+    .btn-like {
+      display: none;
+      position: absolute;
+      top: 24px;
+      right: 24px;
+      z-index: 2;
+      @media(max-width: 991px) {
+        display: flex;
+      }
+    }
+    @media (max-width: 1240px) {
+      width: 474px;
+    }
+    @media(max-width: 991px) {
+      position: relative;
+      margin: 0 auto 28px;
+    }
+  }
+  .card-detail-img {
+    @media (max-width: 1240px) {
+      min-height: 592px;
+      max-height: 592px;
+      img {
+        min-height: 592px;
+        max-height: 592px;
+      }
+    }
+    @media(max-width: 991px) {
+      min-height: 434px;
+      max-height: 434px;
+      img {
+        min-height: 434px;
+        max-height: 434px;
+      }
+    }
+  }
+  .card-preview-img {
+    @media(max-width: 991px) {
+      min-height: 100px;
+      max-height: 100px;
+      img {
+        min-height: 100px;
+        max-height: 100px;
+      }
+    }
+  }
+  .wrapper-swiper-preview-card {
+    @media(max-width: 991px) {
+      padding-top: 8px;
+    }
+  }
+  &__box-info {
+    position: relative;
+    margin-bottom: 32px;
+    padding-left: 488px;
+    min-height: 708px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    justify-content: space-between;
+    @media (max-width: 1240px) {
+      margin-bottom: 36px;
+      padding-left: 494px;
+      min-height: 740px;
+      gap: 20px;
+    }
+    @media (max-width: 991px) {
+      margin-bottom: 28px;
+      min-height: auto;
+      padding-left: 0;
+    }
+  }
+  &__info-top {
+    display: flex;
+    gap: calc(116 / 868 * 100%);
+    @media (max-width: 1240px) {
+      gap: 0;
+    }
+  }
+  &__box-btn-mobile {
+    display: none;
+    @media (max-width: 991px) {
+      display: flex;
+      margin-bottom: 28px;
+      .btn-buy-from {
+        background-color: var(--gray, #F5F5F5);
+        text-decoration-line: none;
+        color: var(--brown-30, #3D3938) !important;
+      }
+    }
+  }
+  .table-character {
+    width: calc(384 / 868 * 100%);
+    @media (max-width: 1240px) {
+      width: 100%;
+      max-width: 384px;
+    }
+  }
+  .card-purchase {
+    width: calc(368 / 868 * 100%);
+    @media (max-width: 1240px) {
+      position: fixed;
+      inset: auto 0 0 0;
+      width: 100%;
+      z-index: 2;
+    }
+  }
+  &__info-bottom {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    @media (max-width: 991px) {
+      gap: 12px;
+    }
+  }
+  &__info-title {
+    color: var(--black, #3D3938);
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 125%;
+    
+  }
+  &__tags {
+    padding-left: 488px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    @media (max-width: 1240px) {
+      padding-left: 0;
+    }
+  }
+  .gtoup-tag {
+    position: absolute;
+    top: 24px;
+    left: 24px;
+    z-index: 2;
+  }
+  
+}

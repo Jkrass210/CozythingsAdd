@@ -1,0 +1,43 @@
+.status {
+  width: fit-content;
+  display: flex;
+  padding: 4px 8px;
+  color: var(--white, #FFF);
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 125%;
+  letter-spacing: 0.224px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  @media (max-width: 1240px) {
+    padding: 4px 12px;
+    font-size: 14px;
+  }
+
+  @media (max-width: 991px) {
+    padding: 2px 6px;
+  }
+  
+  &.in-stock {
+    background-color: var(--powder-20, #B5968C);
+    i {
+      &:last-child {
+        display: none;
+      }
+    }
+  }
+  &.sold {
+    background-color: var(--brown-30, #3D3938);
+    i {
+      &:first-child {
+        display: none;
+      }
+    }
+  }
+  i {
+    font-style: normal;
+  }
+}

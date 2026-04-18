@@ -1,0 +1,21 @@
+//сброс стилей
+@use "base/reset";
+
+//шрифты
+@use "base/fonts";
+
+@use "base/root";
+
+//Базовые стили
+@use "base/base";
+
+//Общии стили
+@use "base/layout";
+
+@use "base/variables";
+
+@use "base/helpers";
+
+@use "components/header-critical";
+
+@use "components/main-critical";

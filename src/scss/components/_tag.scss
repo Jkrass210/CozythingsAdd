@@ -1,0 +1,20 @@
+.tag {
+  width: fit-content;
+  padding: 4px 8px;
+  color: var(--white);
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 125%;
+  letter-spacing: 0.224px;
+  background-color: var(--brown-20);
+  &.discount {
+    background-color: var(--powder-20, #B5968C);
+  }
+  &.new {
+    background-color: #63B549;
+  }
+  &.rare {
+    background-color: #E28C41;
+  }
+}

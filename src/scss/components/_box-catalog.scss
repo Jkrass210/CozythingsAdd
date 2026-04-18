@@ -1,0 +1,16 @@
+.box-catalog {
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(228px, 252px));
+    justify-content: center;
+    gap: 24px;
+    @media (max-width: 1240px) {
+      grid-template-columns: repeat(auto-fit, minmax(160px, 228px));
+      gap: 20px;
+    }
+    @media (max-width: 991px) {
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 8px;
+    }
+  }
+}

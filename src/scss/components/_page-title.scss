@@ -1,0 +1,33 @@
+.page-title {
+  margin-bottom: 44px;
+  @media (max-width: 1240px) {
+    margin-bottom: 32px;
+  }
+  @media (max-width: 991px) {
+    margin-bottom: 28px;
+  }
+  &__line {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    justify-content: space-between;
+    
+  }
+  &__text {
+    color: var(--black, #3D3938);
+    font-family: "IBMPlexSans";
+    font-size: 36px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 130%;
+    letter-spacing: 0.504px;
+    @media (max-width: 1240px) {
+      font-size: 32px;
+      letter-spacing: 0.448px;
+    }
+    @media (max-width: 991px) {
+      font-size: 28px;
+      letter-spacing: 0.392px;
+    }
+  }
+}

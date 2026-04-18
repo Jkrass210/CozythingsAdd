@@ -1,0 +1,18 @@
+.js-zoom-result {
+  position: absolute;
+  top: 0;
+  left: 488px;
+  right: 0;
+  z-index: 2;
+  display: none;
+  height: 800px;
+  background-repeat: no-repeat;
+  border: 1px solid #ddd;
+  @media (max-width: 1240px) {
+    left: 494px;
+  }
+}
+
+.js-zoom-result.active {
+  display: block;
+}

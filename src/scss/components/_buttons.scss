@@ -1,0 +1,49 @@
+.button-brown{
+  color: var(--powder-20);
+  border: 1px solid var(--powder-20);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  &:hover{
+    color: var(--white);
+    background: var(--powder-20);
+    border: 1px solid var(--powder-20);
+  }
+}
+
+.button-brown-border{
+  color: var(--brown-20);
+  border: 1px solid var(--brown-20);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  &:hover{
+    color: var(--white);
+    background: var(--brown-20);
+    border: 1px solid var(--brown-20);
+  }
+}
+
+.button-gray{
+  color: var(--black);
+  background: var(--gray);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  &:hover{
+    color: var(--white);
+    background: var(--powder-20);
+  }
+}
+
+.button-brown-main{
+  color: var(--white);
+  background: var(--powder-20);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  &:hover{
+    color: var(--white);
+    background: var(--brown-20);
+  }
+}

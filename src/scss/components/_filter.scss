@@ -1,0 +1,113 @@
+.filter {
+  margin-bottom: 24px;
+  @media (max-width: 1240px) {
+    margin-bottom: 20px;
+  }
+  &-container {
+    /*@media (max-width: 1240px) {
+      overflow: hidden;
+    }*/
+  }
+  &__top-line {
+    position: relative;
+    margin-bottom: 32px;
+    @media (max-width: 1240px) {
+      margin: 0 -24px 28px -24px;
+      overflow: hidden;
+    }
+    @media (max-width: 991px) {
+      margin: 0 -16px 12px -16px;
+    }
+    &::after, &::before {
+      content: '';
+      pointer-events: none;
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      z-index: 2;
+      width: 128px;
+      transition: opacity 0.4s ease-in-out;
+      @media (max-width: 991px) {
+        width: 36px;
+      }
+    }
+    &::after {
+      left: 0;
+      background: linear-gradient(90deg, #FFF 0%, rgba(255, 255, 255, 0.00) 100%);
+      @media (max-width: 1240px) {
+        left: -24px;
+      }
+      @media (max-width: 991px) {
+        left: -16px;
+      }
+    }
+    &::before {
+      right: 0;
+      background: linear-gradient(270deg, #FFF 0%, rgba(255, 255, 255, 0.00) 100%);
+      @media (max-width: 1240px) {
+        right: -24px;
+      }
+      @media (max-width: 991px) {
+        right: -16px;
+      }
+    }
+    &:has(.swiper-button-lock) {
+      &::after, &::before {
+        display: none;
+      }
+    }
+    &:has(.--next.swiper-button-disabled) {
+      &::after {
+        opacity: 0;
+      }
+    }
+    &:has(.--prev.swiper-button-disabled) {
+      &::before {
+        opacity: 0;
+      }
+    }
+  }
+  &__box-btn-mobile {
+    display: none;
+    @media (max-width: 991px) {
+      display: flex;
+      width: 100%;
+    }
+  }
+  &__close {
+    display: none;
+    @media (max-width: 991px) {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: absolute;
+      top: 19px;
+      right: 16px;
+      width: 48px;
+      height: 48px;
+      flex-shrink: 0;
+      background-color: var(--gray, #F5F5F5);
+    }
+  }
+  &__bottom-line {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    @media (max-width: 1240px) {
+      gap: 16px;
+    }
+    @media (max-width: 991px) {
+      position: fixed;
+      transform: translateX(-120%);
+      flex-direction: column;
+      inset: 0;
+      z-index: 5;
+      padding: 91px 16px 200px;
+      background-color: var(--white);
+      transition: transform 0.2s ease;
+      &.active {
+        transform: none;
+      }
+    }
+  }
+}

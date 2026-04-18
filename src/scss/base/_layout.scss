@@ -1,0 +1,31 @@
+/* Стили для контейнеров и сеток */
+.container {
+  width: 100%;
+  margin: 0 auto;
+  max-width: 1412px;
+  padding: 0 28px;
+  @media (max-width: 1240px) {
+    padding: 0 24px;
+  }
+  @media(max-width: 991px) {
+    padding: 0 16px;
+  }
+}
+
+/** {
+  outline: 2px solid red;
+}*/
+
+/* Выравнивание элементов */
+.text-center {
+  text-align: center;
+}
+
+.text-left {
+  text-align: left;
+}
+
+.text-right {
+  text-align: right;
+}
+

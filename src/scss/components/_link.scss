@@ -1,0 +1,89 @@
+.link {
+  &-filter {
+    &-point {
+      height: 52px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 5px 28px;
+      color: var(--black, #3D3938);
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 135%;
+      letter-spacing: 0.224px;
+      background-color: var(--gray, #F5F5F5);
+      @media (max-width: 1240px) {
+        height: 48px;
+        padding: 5px 20px;
+      }
+      @media (max-width: 991px) {
+        height: 40px;
+        padding: 5px 12px;
+        font-size: 14px;
+      }
+      @media (min-width: 992px) {
+        &:focus-visible,&:hover {
+          color: var(--white);
+          background-color: var(--brown-20, #6B5F5B);
+        }
+      }
+
+      &.active {
+        color: var(--white);
+        background-color: var(--brown-20, #6B5F5B);
+      }
+    }
+  }
+  &-show-more {
+    width: 180px;
+    max-width: 100%;
+    padding: 5px 16px;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--black, #3D3938) !important;
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 135%;
+    letter-spacing: 0.21px;
+    background-color: var(--gray, #F5F5F5);
+    @media(max-width: 991px) {
+      width: 100%;
+    }
+    @media (min-width: 992px) {
+      &:focus-visible,&:hover {
+        background-color: var(--brown-20);
+        color: var(--white) !important;
+      }
+    }
+  }
+  &-pagination {
+    width: 52px;
+    height: 52px;
+    flex-shrink: 0;
+    color: var(--black, #3D3938) !important;
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 135%;
+    letter-spacing: 0.21px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #F5F5F5;
+    @media(max-width: 991px) {
+      width: auto;
+      min-width: 30px;
+      flex: 1;
+    }
+    @media (min-width: 992px) {
+      &:focus-visible,&:hover {
+        background-color: var(--brown-20);
+        color: var(--white) !important;
+      }
+    }
+  }
+}

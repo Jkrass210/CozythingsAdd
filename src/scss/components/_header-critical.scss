@@ -1,0 +1,255 @@
+.header-top {
+  padding: 15px 0;
+  background: var(--gray);
+}
+
+.main-menu__items {
+  gap: 20px;
+  @media(max-width: 991px) {
+    align-items: flex-start;
+  }
+}
+
+.header-top-contact {
+  gap: 24px;
+  @media(max-width: 1240px) {
+    gap: 16px;
+  }
+  @media(max-width: 991px) {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+
+.header-social {
+  gap: 8px;
+}
+
+.header-h{
+  position: sticky;
+  top: 0;
+  background: white;
+  z-index: 5;
+}
+
+.header-center {
+  margin: 16px 0;
+
+  height: 72px;
+
+  .container {
+    position: relative;
+  }
+
+  @media(max-width: 1240px) {
+    height: 64px;
+  }
+  @media(max-width: 991px) {
+    height: auto;
+    margin: 0 0 12px;
+    padding: 16px 0;
+  }
+  &.fixed{
+    margin-bottom: 0;
+    .logo{
+      img{
+        @media(min-width: 991px) {
+          transform: scale(.8);
+        }
+      }
+    }
+  }
+}
+
+.header-center-link {
+  display: flex;
+  align-items: center;
+
+  .icon {
+    width: 22px;
+    margin-right: 6px;
+  }
+}
+
+.header-center-main {
+  padding-bottom: 16px;
+  @media(max-width: 991px) {
+    padding-bottom: 0;
+  }
+}
+
+.logo {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  top: -4px;
+  img{
+    transition: all .25s linear;
+  }
+  @media(max-width: 1240px) {
+    width: 150px;
+  }
+  @media(max-width: 991px) {
+    width: 104px;
+    position: relative;
+    left: auto;
+    transform: translate(0);
+    top: auto;
+  }
+}
+
+.menu {
+  padding: 18px 56px 18px 0;
+  border-bottom: 1px solid var(--brown-10);
+  margin-bottom: 32px;
+  @media(max-width: 1240px) {
+    padding-right: 0;
+    position: relative;
+    &:before {
+      content: '';
+      width: 20px;
+      height: 100%;
+      background: linear-gradient(to right, white, transparent);
+      position: absolute;
+      left: -1px;
+      top: 0;
+    }
+    &:after {
+      content: '';
+      width: 20px;
+      height: 100%;
+      background: linear-gradient(to left, white, transparent);
+      position: absolute;
+      right: -1px;
+      top: 0;
+    }
+  }
+}
+
+.menu-item {
+  flex-shrink: 0;
+  position: relative;
+}
+
+
+
+.menu-items {
+  gap: 20px;
+  overflow: auto;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+.main-menu__start {
+  position: relative;
+  @media(max-width: 991px) {
+    display: none;
+  }
+}
+
+.menu-tablet {
+  display: none;
+  @media(max-width: 1240px) {
+    display: flex;
+    align-items: center;
+    svg {
+      transition: all .25s linear;
+      width: 18px;
+      height: 18px;
+      margin-left: 2px;
+    }
+  }
+}
+
+.main-menu {
+  @media(max-width: 1240px) {
+    position: absolute;
+    opacity: 0;
+  }
+}
+
+.button-catalog{
+  @media(max-width: 991px) {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 130px;
+    height: 40px;
+    color: var(--white);
+    background: var(--brown-20);
+    .icon{
+      width: 18px;
+      height: 18px;
+      stroke: var(--white);
+      margin-right: 4px;
+    }
+  }
+}
+
+.menu-close{
+  display: none;
+}
+
+.header-bottom{
+  @media(max-width: 991px) {
+    position: fixed;
+    width: 100%;
+    right: -100%;
+  }
+}
+
+.mobile-menu{
+  position: fixed;
+  bottom: -64px;
+  height: 64px;
+  background: var(--brown-10);
+  z-index: 2;
+  width: 100%;
+  transition: all .25s linear;
+  display: none;
+  @media(max-width: 991px) {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 0 20px;
+  }
+  &.active{
+    bottom: 0;
+  }
+}
+
+.mobile-menu-icon{
+  position: relative;
+  svg{
+    width: 32px;
+    height: 32px;
+    fill: transparent;
+    stroke: var(--brown-20);
+  }
+}
+
+.catalog-main{
+  //position: relative;
+}
+
+.catalog-menu, .menu-item_sub{
+  position: absolute;
+  top: calc(100%);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.blackout{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 3;
+  background: rgba(0, 0, 0, 0.7);
+  transition: all .25s linear;
+  opacity: 0;
+  pointer-events: none;
+}
