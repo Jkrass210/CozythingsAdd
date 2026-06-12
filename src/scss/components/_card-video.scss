@@ -1,0 +1,106 @@
+.card-video {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  &__btn {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    &:focus-visible,&:focus {
+      outline: none;
+    }
+    @media (min-width: 992px) {
+      &:focus-visible,&:hover {
+        & + .box-video {
+          .play {
+            width: 58px;
+            height: 58px;
+          }
+        }
+      }
+    }
+    span {
+      display: none;
+    }
+  }
+  .box-video {
+    position: relative;
+    width: 100%;
+    height: 356px;
+    max-height: 356px;
+    min-height: 356px;
+    overflow: hidden;
+    @media (max-width: 991px) {
+      height: 232px;
+      max-height: 232px;
+      min-height: 232px;
+    }
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .tag {
+      position: absolute;
+      bottom: 20px;
+      right: 20px;
+      background-color: var(--powder-20, #B5968C);
+      @media (max-width: 1240px) {
+        right: 59px;
+      }
+      @media (max-width: 991px) {
+        display: none;
+      }
+    }
+    .play {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+  }
+  &__bottom {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    @media (max-width: 1240px) {
+      gap: 8px;
+    }
+  }
+  &__title {
+    color: var(--brown-30, #3D3938);
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 130%;
+    letter-spacing: 0.28px;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    @media (max-width: 1240px) {
+      font-size: 18px;
+    }
+  }
+  &__desc {
+    overflow: hidden;
+    color: var(--gray-text, #9E9C9B);
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 130%;
+    letter-spacing: 0.21px;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    @media (max-width: 1240px) {
+      font-size: 14px;
+    }
+  }
+}

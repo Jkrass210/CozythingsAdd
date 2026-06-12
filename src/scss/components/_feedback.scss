@@ -1,0 +1,16 @@
+.feedback {
+  padding: 52px;
+  background-color: var(--gray);
+  background-image: url("../images/feedback/bg.svg");
+  background-repeat: no-repeat;
+  background-position: center right;
+  background-size: contain;
+  @media (max-width: 1240px) {
+    padding: 36px;
+    background-image: url("../images/feedback/bg1200.svg");
+  }
+  @media (max-width: 991px) {
+    padding: 24px;
+    background-image: none;
+  }
+}

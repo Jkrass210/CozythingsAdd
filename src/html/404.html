@@ -1,0 +1,33 @@
+@@include('parts/head.html')
+
+@@include('parts/header.html')
+
+<main>
+
+  <section class="page-error">
+    <div class="page-error__container">
+      <div class="page-error__content">
+        <div class="page-error__box-img">
+          <img src="images/404/404.png" alt="404">
+        </div>
+        <div class="page-error__box-text">
+          <h2 class="page-error__title">Запрашиваемая страница <br>не найдена или удалена</h2>
+          <p class="page-error__description">К сожалению данной страницы по этому адресу больше не существует </p>
+          <div class="page-error__box-buttons">
+            <a href="/" class="page-error__button main">
+              <span class="text">Открыть главную</span>
+            </a>
+            <a href="#" class="page-error__button catalog">
+              <span class="text">Перейти в каталог</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+@@include('parts/footer.html')
+
+@@include('parts/script.html')

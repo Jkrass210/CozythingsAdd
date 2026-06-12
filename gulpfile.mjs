@@ -67,5 +67,5 @@ export const build = series(
     htmlWebpReplaceTask, // Заменяем изображения на <picture> после обработки
     addPreloadToLCP, // Добавляем предзагрузку для LCP-элементов
     addPreloadFonts,
-    addCriticalCssToHead
+    // addCriticalCssToHead
 );

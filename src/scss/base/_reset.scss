@@ -61,10 +61,10 @@ input[type="number"] {
 }
 
 /* Убираем стандартное поведение при выделении текста */
-::selection {
+/* ::selection {
   background-color: transparent;
   color: inherit;
-}
+} */
 
 /* Сброс стилизации для всех изображений */
 img {

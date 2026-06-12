@@ -1,0 +1,65 @@
+.card-brand {
+  min-height: 330px;
+  display: flex;
+  @media (max-width: 991px) {
+    min-height: 256px;
+  }
+  .title {
+    display: none;
+  }
+  &__link {
+    padding: 28px;
+    border: 1px solid var(--gray, #F5F5F5);
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    &:focus-visible,&:focus {
+      outline: none;
+    }
+    @media (max-width: 991px) {
+      padding: 20px;
+    }
+    @media (min-width: 992px) {
+      &:focus-visible,&:hover {
+        background-color: var(--gray);
+      }
+    }
+  }
+  &__img {
+    padding: 32px 20px;
+    width: 100%;
+    height: 184px;
+    min-height: 184px;
+    max-height: 184px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    @media (max-width: 991px) {
+      height: 152px;
+      min-height: 152px;
+      max-height: 152px;
+    }
+    img {
+      max-height: 120px;
+      object-fit: contain;
+    }
+  }
+  &__name {
+    color: var(--black, #3D3938);
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 130%;
+    letter-spacing: 0.28px;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    @media (max-width: 991px) {
+      font-size: 18px;
+    }
+  }
+}

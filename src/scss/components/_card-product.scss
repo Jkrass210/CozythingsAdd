@@ -102,6 +102,12 @@
     @media (max-width: 1240px) {
       gap: 4px;
     }
+
+    &:has(.card-product__btn-info) {
+      .box-price {
+        display: none;
+      }
+    }
   }
   &__buy {
     height: 46px;

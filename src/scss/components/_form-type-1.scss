@@ -1,0 +1,96 @@
+.form-type-1 {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+  @media (max-width: 1240px) {
+    gap: 32px;
+  }
+  @media (max-width: 991px) {
+    gap: 24px;
+  }
+  &__title {
+    color: var(--black, #3D3938);
+    font-family: "IBMPlexSans";
+    font-size: 36px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 130%;
+    letter-spacing: 0.504px;
+    @media (max-width: 1240px) {
+      font-size: 32px;
+      letter-spacing: 0.448px;
+    }
+    @media (max-width: 991px) {
+      font-size: 28px;
+      letter-spacing: 0.392px;
+    }
+  }
+  &__wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    @media (max-width: 1240px) {
+      gap: 28px;
+    }
+    @media (max-width: 991px) {
+      gap: 24px;
+    }
+  }
+  &__group-input {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    @media (max-width: 1240px) {
+      gap: 12px;
+    }
+  }
+  .input-type-2 {
+    width: calc(50% - 12px);
+    @media (max-width: 1240px) {
+      width: calc(50% - 10px);
+    }
+    @media (max-width: 991px) {
+      width: 100%;
+    }
+  }
+  .textarea-type-2 {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: calc(50% - 12px);
+    @media (max-width: 1240px) {
+      width: calc(50% - 10px);
+    }
+    @media (max-width: 991px) {
+      position: static;
+      width: 100%;
+    }
+    &__textarea {
+      min-height: 156px;
+      height: 100%;
+    }
+  }
+  &__group-btns {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: flex-start;
+    @media (max-width: 1240px) {
+      gap: 16px;
+    }
+  }
+  .check {
+    align-items: start;
+    @media (min-width: 1241px) {
+      align-items: center;
+    }
+  }
+  .check-label {
+    max-width: 442px;
+    @media (min-width: 1241px) {
+      max-width: 100%;
+    }
+  }
+}

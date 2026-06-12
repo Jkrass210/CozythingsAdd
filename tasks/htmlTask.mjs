@@ -213,5 +213,5 @@ export const build = gulp.series(
     htmlWebpReplaceTask,
     addPreloadToLCP,
     addPreloadFonts,
-    addCriticalCssToHead
+    // addCriticalCssToHead // отключено: оставляем <link href="css/critical.css"> как в dev
 );

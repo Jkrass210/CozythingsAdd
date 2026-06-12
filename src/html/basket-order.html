@@ -1,0 +1,450 @@
+@@include('parts/head.html')
+
+@@include('parts/header.html')
+
+<main>
+
+  <div class="path">
+    <div class="container">
+      <div class="path__line">
+        <a href="index.html" class="path__back-link" aria-label="Назад на главную">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="9" viewBox="0 0 18 9" fill="none">
+            <path
+              d="M16.5996 5.01838C16.931 5.01838 17.1996 4.74975 17.1996 4.41838C17.1996 4.08701 16.931 3.81838 16.5996 3.81838L16.5996 4.41838L16.5996 5.01838ZM0.175345 3.99411C-0.0589694 4.22843 -0.0589695 4.60833 0.175344 4.84264L3.99372 8.66102C4.22804 8.89533 4.60793 8.89533 4.84225 8.66102C5.07656 8.4267 5.07656 8.0468 4.84225 7.81249L1.44814 4.41838L4.84225 1.02427C5.07657 0.78995 5.07657 0.410052 4.84225 0.175737C4.60794 -0.0585778 4.22804 -0.0585779 3.99372 0.175736L0.175345 3.99411ZM16.5996 4.41838L16.5996 3.81838L0.59961 3.81838L0.599609 4.41838L0.599609 5.01838L16.5996 5.01838L16.5996 4.41838Z"
+              fill="currentColor" />
+          </svg>
+        </a>
+        <ul class="path__list dragscroll">
+          <li>
+            <a href="index.html" class="path__link">
+              <span class="text">Главная страница</span>
+            </a>
+          </li>
+          <li>
+            <span class="path__link">
+              <span class="text">Оформление заказа</span>
+            </span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-title">
+    <div class="container">
+      <div class="page-title__line">
+        <h1 class="page-title__text">Оформление заказа</h1>
+      </div>
+    </div>
+  </div>
+
+  <section class="mb-100">
+    <div class="container">
+      <div class="basket order">
+        <div class="basket__left js-tabs-1">
+          <div class="basket__choice-line js-tabs-1-line-btn">
+            <button class="btn-choice js-tabs-1-btn">
+              <span class="text">Физическое лицо</span>
+            </button>
+            <button class="btn-choice js-tabs-1-btn">
+              <span class="text">Юридическое лицо</span>
+            </button>
+          </div>
+          <div class="basket__choice-content-wrapper js-tabs-1-container-boxs">
+            <div class="basket__choice-content js-tabs-1-box">
+              <div class="basket__choice-content-item">
+                <h3 class="basket__choice-content-title">Данные о компании</h3>
+                <div class="basket__goup-input">
+                  <label class="input-type-1">
+                    <input class="input-type-1__input" type="text" placeholder="Наименование компании">
+                    <span class="error-message">Это поле не может быть пустым!</span>
+                  </label>
+                  <label class="input-type-1">
+                    <input class="input-type-1__input" type="text" placeholder="ИНН">
+                    <span class="error-message">Это поле не может быть пустым!</span>
+                  </label>
+                  <label class="textarea-type-1">
+                    <textarea class="textarea-type-1__text" placeholder="Комментарий (не обязательно)"></textarea>
+                  </label>
+                </div>
+              </div>
+              <div class="basket__choice-content-item">
+                <h3 class="basket__choice-content-title">Контактное лицо</h3>
+                <div class="basket__goup-input">
+                  <label class="input-type-1">
+                    <input class="input-type-1__input" type="text" placeholder="Савельев Максим">
+                    <span class="error-message">Это поле не может быть пустым!</span>
+                  </label>
+                  <label class="input-type-1">
+                    <input class="input-type-1__input" type="text" placeholder="Номер телефона">
+                    <span class="error-message">Это поле не может быть пустым!</span>
+                  </label>
+                  <label class="input-type-1">
+                    <input class="input-type-1__input" type="text" placeholder="Эл. адрес">
+                    <span class="error-message">Это поле не может быть пустым!</span>
+                  </label>
+                </div>
+              </div>
+              <div class="basket__choice-content-item width-100">
+                <h3 class="basket__choice-content-title">Состав заказа</h3>
+                <ul class="basket__list">
+                  <li>
+                    <article class="card-basket">
+                      <div class="card-basket__main-info">
+                        <div class="card-basket__img">
+                          <img src="images/card-detail-img/1.jpg" alt="img">
+                        </div>
+                        <div class="card-basket__info">
+                          <h3 class="card-basket__title">Фарфоровая статуэтка "Маленькая девочка китаянка вышивает
+                            голубя" ЛФЗ
+                          </h3>
+                          <div class="table-character__line">
+                            <span class="name">Артикул:</span>
+                            <span class="info">сф-2359</span>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="box-container">
+                        <div class="box-container__left">
+                          <span class="volume">1 шт</span>
+                        </div>
+                        <div class="box-container__right">
+                          <div class="box-price">
+                            <span class="old-price">47 790 ₽</span>
+                            <span class="actual-price">33 790 ₽</span>
+                          </div>
+                        </div>
+                      </div>
+                    </article>
+                  </li>
+                  <li>
+                    <article class="card-basket">
+                      <div class="card-basket__main-info">
+                        <div class="card-basket__img">
+                          <img src="images/card-detail-img/1.jpg" alt="img">
+                        </div>
+                        <div class="card-basket__info">
+                          <h3 class="card-basket__title">Фарфоровая статуэтка "Маленькая девочка китаянка вышивает
+                            голубя" ЛФЗ
+                          </h3>
+                          <div class="table-character__line">
+                            <span class="name">Артикул:</span>
+                            <span class="info">сф-2359</span>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="box-container">
+                        <div class="box-container__left">
+                          <span class="volume">1 шт</span>
+                        </div>
+                        <div class="box-container__right">
+                          <div class="box-price">
+                            <span class="old-price">47 790 ₽</span>
+                            <span class="actual-price">33 790 ₽</span>
+                          </div>
+                        </div>
+                      </div>
+                    </article>
+                  </li>
+                  <li>
+                    <article class="card-basket">
+                      <div class="card-basket__main-info">
+                        <div class="card-basket__img">
+                          <img src="images/card-detail-img/1.jpg" alt="img">
+                        </div>
+                        <div class="card-basket__info">
+                          <h3 class="card-basket__title">Фарфоровая статуэтка "Маленькая девочка китаянка вышивает
+                            голубя" ЛФЗ
+                          </h3>
+                          <div class="table-character__line">
+                            <span class="name">Артикул:</span>
+                            <span class="info">сф-2359</span>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="box-container">
+                        <div class="box-container__left">
+                          <span class="volume">1 шт</span>
+                        </div>
+                        <div class="box-container__right">
+                          <div class="box-price">
+                            <span class="old-price">47 790 ₽</span>
+                            <span class="actual-price">33 790 ₽</span>
+                          </div>
+                        </div>
+                      </div>
+                    </article>
+                  </li>
+                </ul>
+              </div>
+              <div class="basket__choice-content-item">
+                <h3 class="basket__choice-content-title">Способ доставки</h3>
+                <div class="basket__goup-input">
+                  <label class="radio-type-1">
+                    <input class="radio-type-1__input" type="radio" name="delivery" checked value="Самовывоз">
+                    <span class="castom"></span>
+                    <span class="text">Самовывоз</span>
+                  </label>
+                  <label class="radio-type-1">
+                    <input class="radio-type-1__input" type="radio" name="delivery" value="Доставка">
+                    <span class="castom"></span>
+                    <span class="text">Доставка</span>
+                  </label>
+                </div>
+              </div>
+              <div class="basket__choice-content-item">
+                <h3 class="basket__choice-content-title">Адрес доставки</h3>
+                <div class="basket__goup-input">
+                  <label class="input-type-1 local-input">
+                    <input class="input-type-1__input" type="text" placeholder="Введите полный адрес доставки">
+                  </label>
+                  <p class="basket__goup-input-text">
+                    Для уточнения всех деталей доставки после оформления заказа с вами свяжется наш менеджер
+                  </p>
+                </div>
+              </div>
+              <div class="basket__choice-content-item">
+                <h3 class="basket__choice-content-title">Способ оплаты</h3>
+                <div class="basket__goup-input">
+                  <label class="radio-type-1">
+                    <input class="radio-type-1__input" type="radio" checked name="payment" value="Перевод">
+                    <span class="castom"></span>
+                    <span class="text">Перевод</span>
+                  </label>
+                  <label class="radio-type-1">
+                    <input class="radio-type-1__input" type="radio" name="payment"
+                      value="Безналичная оплата (для юр.лиц)">
+                    <span class="castom"></span>
+                    <span class="text">Безналичная оплата (для юр.лиц)</span>
+                  </label>
+                </div>
+              </div>
+            </div>
+            <div class="basket__choice-content js-tabs-1-box">
+              <div class="basket__choice-content-item">
+                <h3 class="basket__choice-content-title">Данные о компании 2</h3>
+                <div class="basket__goup-input">
+                  <label class="input-type-1">
+                    <input class="input-type-1__input" type="text" placeholder="Наименование компании">
+                    <span class="error-message">Это поле не может быть пустым!</span>
+                  </label>
+                  <label class="input-type-1">
+                    <input class="input-type-1__input" type="text" placeholder="ИНН">
+                    <span class="error-message">Это поле не может быть пустым!</span>
+                  </label>
+                  <label class="textarea-type-1">
+                    <textarea class="textarea-type-1__text" placeholder="Комментарий (не обязательно)"></textarea>
+                  </label>
+                </div>
+              </div>
+              <div class="basket__choice-content-item">
+                <h3 class="basket__choice-content-title">Контактное лицо 2</h3>
+                <div class="basket__goup-input">
+                  <label class="input-type-1">
+                    <input class="input-type-1__input" type="text" placeholder="Савельев Максим">
+                    <span class="error-message">Это поле не может быть пустым!</span>
+                  </label>
+                  <label class="input-type-1">
+                    <input class="input-type-1__input" type="text" placeholder="Номер телефона">
+                    <span class="error-message">Это поле не может быть пустым!</span>
+                  </label>
+                  <label class="input-type-1">
+                    <input class="input-type-1__input" type="text" placeholder="Эл. адрес">
+                    <span class="error-message">Это поле не может быть пустым!</span>
+                  </label>
+                </div>
+              </div>
+              <div class="basket__choice-content-item width-100">
+                <h3 class="basket__choice-content-title">Состав заказа</h3>
+                <ul class="basket__list">
+                  <li>
+                    <article class="card-basket">
+                      <div class="card-basket__main-info">
+                        <div class="card-basket__img">
+                          <img src="images/card-detail-img/1.jpg" alt="img">
+                        </div>
+                        <div class="card-basket__info">
+                          <h3 class="card-basket__title">Фарфоровая статуэтка "Маленькая девочка китаянка вышивает
+                            голубя" ЛФЗ
+                          </h3>
+                          <div class="table-character__line">
+                            <span class="name">Артикул:</span>
+                            <span class="info">сф-2359</span>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="box-container">
+                        <div class="box-container__left">
+                          <span class="volume">1 шт</span>
+                        </div>
+                        <div class="box-container__right">
+                          <div class="box-price">
+                            <span class="old-price">47 790 ₽</span>
+                            <span class="actual-price">33 790 ₽</span>
+                          </div>
+                        </div>
+                      </div>
+                    </article>
+                  </li>
+                  <li>
+                    <article class="card-basket">
+                      <div class="card-basket__main-info">
+                        <div class="card-basket__img">
+                          <img src="images/card-detail-img/1.jpg" alt="img">
+                        </div>
+                        <div class="card-basket__info">
+                          <h3 class="card-basket__title">Фарфоровая статуэтка "Маленькая девочка китаянка вышивает
+                            голубя" ЛФЗ
+                          </h3>
+                          <div class="table-character__line">
+                            <span class="name">Артикул:</span>
+                            <span class="info">сф-2359</span>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="box-container">
+                        <div class="box-container__left">
+                          <span class="volume">1 шт</span>
+                        </div>
+                        <div class="box-container__right">
+                          <div class="box-price">
+                            <span class="old-price">47 790 ₽</span>
+                            <span class="actual-price">33 790 ₽</span>
+                          </div>
+                        </div>
+                      </div>
+                    </article>
+                  </li>
+                  <li>
+                    <article class="card-basket">
+                      <div class="card-basket__main-info">
+                        <div class="card-basket__img">
+                          <img src="images/card-detail-img/1.jpg" alt="img">
+                        </div>
+                        <div class="card-basket__info">
+                          <h3 class="card-basket__title">Фарфоровая статуэтка "Маленькая девочка китаянка вышивает
+                            голубя" ЛФЗ
+                          </h3>
+                          <div class="table-character__line">
+                            <span class="name">Артикул:</span>
+                            <span class="info">сф-2359</span>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="box-container">
+                        <div class="box-container__left">
+                          <span class="volume">1 шт</span>
+                        </div>
+                        <div class="box-container__right">
+                          <div class="box-price">
+                            <span class="old-price">47 790 ₽</span>
+                            <span class="actual-price">33 790 ₽</span>
+                          </div>
+                        </div>
+                      </div>
+                    </article>
+                  </li>
+                </ul>
+              </div>
+              <div class="basket__choice-content-item">
+                <h3 class="basket__choice-content-title">Способ доставки</h3>
+                <div class="basket__goup-input">
+                  <label class="radio-type-1">
+                    <input class="radio-type-1__input" type="radio" name="delivery" checked value="Самовывоз">
+                    <span class="castom"></span>
+                    <span class="text">Самовывоз</span>
+                  </label>
+                  <label class="radio-type-1">
+                    <input class="radio-type-1__input" type="radio" name="delivery" value="Доставка">
+                    <span class="castom"></span>
+                    <span class="text">Доставка</span>
+                  </label>
+                </div>
+              </div>
+              <div class="basket__choice-content-item">
+                <h3 class="basket__choice-content-title">Адрес доставки</h3>
+                <div class="basket__goup-input">
+                  <label class="input-type-1 local-input">
+                    <input class="input-type-1__input" type="text" placeholder="Введите полный адрес доставки">
+                  </label>
+                  <p class="basket__goup-input-text">
+                    Для уточнения всех деталей доставки после оформления заказа с вами свяжется наш менеджер
+                  </p>
+                </div>
+              </div>
+              <div class="basket__choice-content-item">
+                <h3 class="basket__choice-content-title">Способ оплаты</h3>
+                <div class="basket__goup-input">
+                  <label class="radio-type-1">
+                    <input class="radio-type-1__input" type="radio" checked name="payment" value="Перевод">
+                    <span class="castom"></span>
+                    <span class="text">Перевод</span>
+                  </label>
+                  <label class="radio-type-1">
+                    <input class="radio-type-1__input" type="radio" name="payment"
+                      value="Безналичная оплата (для юр.лиц)">
+                    <span class="castom"></span>
+                    <span class="text">Безналичная оплата (для юр.лиц)</span>
+                  </label>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="basket__right">
+          <article class="card-basket-total">
+            <div class="card-basket-total__top">
+              <h2 class="card-basket-total__title">Ваш заказ</h2>
+            </div>
+            <div class="card-basket-total__table">
+              <div class="card-basket-total__table-line">
+                <span class="name">Товаров</span>
+                <span class="between"></span>
+                <span class="info">3</span>
+              </div>
+              <div class="card-basket-total__table-line">
+                <span class="name">На сумму</span>
+                <span class="between"></span>
+                <span class="info">101 370 ₽</span>
+              </div>
+              <div class="card-basket-total__table-line">
+                <span class="name">Ваша скидка</span>
+                <span class="between"></span>
+                <span class="info">27 255 ₽</span>
+              </div>
+            </div>
+            <div class="card-basket-total__bottom">
+              <div class="card-basket-total__bottom-line">
+                <span class="name">Итого:</span>
+                <span class="between"></span>
+                <span class="info">101 370 ₽</span>
+              </div>
+              <a href="#" class="btn-basket-buy">
+                <span class="text">Перейти к оформлению</span>
+              </a>
+            </div>
+            <div class="card-basket-total__check">
+              <div class="check">
+                <div class="check-icon">
+                  <input type="checkbox" class="input-absolute" id="agreed-subscribe">
+                  <span class="check-icon__square">
+                    <svg class="icon">
+                      <use xlink:href="images/sprite.svg#icon-check"></use>
+                    </svg>
+                  </span>
+                </div>
+                <label for="agreed-subscribe" class="check-label size-13">Нажимая на кнопку «Подписаться» Вы даёте <a
+                    href="#">согласие на обработку персональных данных</a> </label>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+@@include('parts/footer.html')
+
+@@include('parts/script.html')

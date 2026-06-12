@@ -1,5 +1,6 @@
-import { lazyLoadMedia } from './utils/lazyload';
-import { initSwiper } from './library/swiper';
+import { lazyLoadMedia, observeLazyMedia } from './utils/lazyload';
+import { addPreloadToLCP } from './utils/LCPFile';
+import { initSwiper, observeSwipers } from './library/swiper';
 import { initDetailCardSwiper } from './library/initDetailCardSwiper';
 import { initFancybox } from './library/fancybox';
 import { initNotyf } from './library/notification';
@@ -25,11 +26,23 @@ import {initCheckWidth} from "./main/initCheckWidth";
 import {initBurgerMenu} from "./main/initBurgerMenu";
 import {initGalleryModal} from "./main/initGalleryModal";
 import {initImageZoom} from "./main/initImageZoom";
+import {initBoxContainerCounter} from "./main/initBoxContainerCounter";
+import {initTabs1} from "./main/initTabs1";
+import {initVideoIframeLoader} from "./main/initVideoIframeLoader";
+import {initCopyBox} from "./main/initCopyBox";
+import {initFormValidation} from "./main/initFormValidation";
+import {initCookiesModal} from "./main/initCookiesModal";
+
+window.lazyLoadMedia = lazyLoadMedia;
+window.addPreloadToLCP = addPreloadToLCP;
+window.initSwiper = initSwiper;
 
 document.addEventListener('DOMContentLoaded', () => {
     lazyLoadMedia();
+    observeLazyMedia();
     //initAccordion();
     initSwiper();
+    observeSwipers();
     initDetailCardSwiper();
     initFancybox();
     initFooterAccordion();
@@ -47,8 +60,14 @@ document.addEventListener('DOMContentLoaded', () => {
     initCheckWidth();
     initBurgerMenu();
     initGalleryModal();
-
+    initCookiesModal();
     initImageZoom();
+    initBoxContainerCounter();
+    initTabs1();
+    initVideoIframeLoader();
+    initCopyBox();
+
+    initFormValidation();
 
     // initNotyf();
     // initializeTabs();

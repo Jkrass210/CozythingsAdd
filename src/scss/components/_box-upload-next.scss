@@ -1,0 +1,39 @@
+.box-upload-next {
+  &__link {
+    cursor: pointer;
+    padding: 16px 24px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    justify-content: space-between;
+    color: var(--brown-20, #6B5F5B);
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 150%;
+    border: 1px solid var(--brown-20, #6B5F5B);
+    @media (max-width: 991px) {
+      padding: 14px 20px;
+      gap: 10px;
+    }
+    &:focus-visible,&:focus {
+      outline: none;
+    }
+    &.disabled {
+      pointer-events: none;
+      .loader {
+        display: flex;
+      }
+    }
+    .loader {
+      display: none;
+      width: 20px;
+      height: 20px;
+      border: 2px solid var(--brown-10, #D8D2D0);
+      border-top-color: var(--brown-20, #6B5F5B);
+      border-radius: 50%;
+      animation: spin 1s linear infinite;
+    }
+  }
+}

@@ -23,6 +23,8 @@
     "gulp-fonter": "^0.3.0",
     "imagemin": "^9.0.1",
     "imagemin-webp": "^8.0.0",
+    "inputmask": "^5.0.9",
+    "jquery": "^4.0.0",
     "notyf": "^3.10.0",
     "swiper": "^11.2.6",
     "tippy.js": "^6.3.7",
@@ -31,6 +33,7 @@
   },
   "devDependencies": {
     "@types/cheerio": "^0.22.35",
+    "@types/jquery": "^4.0.0",
     "@types/through2": "^2.0.41",
     "autoprefixer": "^10.4.21",
     "browser-sync": "^3.0.4",

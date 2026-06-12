@@ -22,7 +22,7 @@ export async function jsTask() {
         .pipe(gulpEsbuild({
             loader: { '.ts': 'ts' },
             bundle: true,
-            minify: true,  // Включаем минификацию
+            //minify: true,  // Включаем минификацию
             sourcemap: true, // Включаем исходные карты для отладки
             target: ['es2017'],
             entryNames: '[name]',  // Используем исходное имя для файлов

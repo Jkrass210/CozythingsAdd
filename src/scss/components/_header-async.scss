@@ -194,9 +194,10 @@ body{
     transition: all .25s linear;
     padding: 32px 64px 32px 32px;
     z-index: 5;
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 24px;
+    /* display: grid;
+    grid-template-columns: repeat(3, 1fr); */
+    column-count: 3;
+    column-gap: 24px;
     box-shadow: 1px 5px 10px rgba(0, 0, 0, 0.1);
     &:before{
       content: '';
@@ -225,6 +226,9 @@ body{
     display: flex;
     flex-direction: column;
     gap: 12px;
+    &:not(:last-child){
+      margin-bottom: 24px;
+    }
   }
 
   .catalog-menu__head{

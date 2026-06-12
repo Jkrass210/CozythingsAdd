@@ -1,0 +1,31 @@
+.box-container {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  @media (max-width: 991px) {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .box-price {
+    flex-direction: row;
+    align-items: center;
+    gap: 6px;
+    @media (max-width: 991px) {
+      flex-direction: column;
+      align-items: start;
+      gap: 0;
+    }
+  }
+  .old-price {
+    font-size: 17px;
+    @media (max-width: 991px) {
+      font-size: 14px;
+    }
+  }
+  .actual-price {
+    font-size: 20px;
+    @media (max-width: 991px) {
+      font-size: 18px;
+    }
+  }
+}

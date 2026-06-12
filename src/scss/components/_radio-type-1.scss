@@ -1,0 +1,65 @@
+.radio-type-1 {
+  position: relative;
+  cursor: pointer;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  width: 100%;
+  height: 56px;
+  padding: 16px 20px;
+  border: 1px solid var(--brown-10, #D8D2D0);
+  transition: border-color 0.4s ease-in-out;
+  @media (max-width: 991px) {
+    height: 52px;
+    padding: 15px 14px;
+  }
+  &:has(.radio-type-1__input:checked) {
+    border-color: var(--brown-20, #6B5F5B);
+  }
+  &__input {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    outline: none !important;
+    &:checked + .castom {
+      border-color: var(--brown-20, #6B5F5B);
+      &::before {
+        opacity: 1;
+      }
+    }
+    &:checked + .castom + .text {
+      color: var(--brown-20, #6B5F5B);
+    }
+  }
+  .castom {
+    margin: 3px;
+    border: 1px solid var(--gray-text, #9E9C9B);;
+    width: 18px;
+    height: 18px;
+    border-radius: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: border-color 0.4s ease-in-out;
+    &::before {
+      content: '';
+      width: 10px;
+      height: 10px;
+      border-radius: 100%;
+      background-color: var(--brown-20, #6B5F5B);
+      transition: opacity 0.4s ease-in-out;
+      opacity: 0;
+    }
+  }
+  .text {
+    color: var(--gray-text, #9E9C9B);
+    font-size: 17px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 135%;
+    transition: color 0.4s ease-in-out;
+    @media (max-width: 991px) {
+      font-size: 16px;
+    }
+  }
+}

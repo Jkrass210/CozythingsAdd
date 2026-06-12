@@ -1,0 +1,101 @@
+.search-type-1 {
+  width: 100%;
+  &__box {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    gap: 8px;
+    @media (max-width: 991px) {
+      position: relative;
+      gap: 0;
+    }
+  }
+  &__label {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url("../images/search-type-1/search.svg");
+    background-repeat: no-repeat;
+    background-position: center left 16px;
+    @media (max-width: 991px) {
+      background-image: none;
+    }
+  }
+  &__input {
+    width: 100%;
+    height: 54px;
+    padding: 5px 16px 5px 48px;
+    border: 1px solid var(--brown-10);
+    background-color: transparent;
+    color: var(--black);
+    font-size: 17px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 135%;
+    letter-spacing: 0.238px;
+    @media (max-width: 1240px) {
+      font-size: 16px;
+    }
+    @media (max-width: 991px) {
+      height: 50px;
+      padding: 5px 40px 5px 16px;
+    }
+    &::placeholder {
+      color: var(--gray-text, #9E9C9B);
+    }
+  }
+  &__btn {
+    width: 180px;
+    max-width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px 16px;
+    height: 54px;
+    border: 1px solid var(--powder-20, #B5968C);
+    background-color: var(--powder-20, #B5968C);
+    color: var(--white);
+    color: var(--white, #FFF);
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 135%;
+    letter-spacing: 0.224px;
+    transition: background-color 0.4s ease-in-out, color 0.4s ease-in-out;
+    @media (max-width: 991px) {
+      position: absolute;
+      top: 15px;
+      right: 16px;
+      bottom: 15px;
+      width: 22px;
+      height: 22px;
+      padding: 0;
+      background-color: transparent;
+      border: none;
+      color: var(--black);
+    }
+    .text {
+      @media (max-width: 991px) {
+        display: none;
+      }
+    }
+    .svg {
+      display: none;
+      @media (max-width: 991px) {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+    }
+    &:focus-visible,&:focus {
+      outline: none;
+    }
+    @media (min-width: 992px) {
+      &:focus-visible,&:hover {
+        background-color: transparent;
+        color: var(--powder-20, #B5968C);
+      }
+    }
+  }
+}

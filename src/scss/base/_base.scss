@@ -39,3 +39,9 @@ picture{
   align-items: center;
   justify-content: center;
 }
+
+.mobile-hidden {
+  @media(max-width: 991px) {
+    display: none !important;
+  }
+}

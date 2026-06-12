@@ -17,4 +17,13 @@
   &.rare {
     background-color: #E28C41;
   }
+  &.NEWPRODUCT {
+    background-color: #63B549;
+  }
+  &.SALELEADER {
+    background-color: #E28C41;
+  }
+  &.SPECIALOFFER {
+    background-color: var(--powder-20, #B5968C);
+  }
 }

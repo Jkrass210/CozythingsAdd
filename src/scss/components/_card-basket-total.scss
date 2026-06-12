@@ -1,0 +1,109 @@
+.card-basket-total {
+  position: sticky;
+  top: calc(72px + 58px);
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--gray, #F5F5F5);
+  @media (max-width: 1240px) {
+    top: calc(136px + 58px);
+    padding: 20px;
+  }
+  @media (max-width: 1020px) {
+    position: static;
+  }
+  &__top {
+    margin-bottom: 16px;
+    @media (max-width: 1240px) {
+      margin-bottom: 12px;
+    }
+  }
+  &__title {
+    color: var(--black, #3D3938);
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+  }
+  &__table {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 20px;
+    @media (max-width: 1240px) {
+      margin-bottom: 16px;
+    }
+  }
+  &__table-line {
+    display: flex;
+    justify-content: space-between;
+    .name {
+      color: var(--gray-text, #9E9C9B);
+      font-size: 17px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: normal;
+      @media (max-width: 1240px) {
+        font-size: 16px;
+      }
+    }
+    .between {
+      margin: 0 8px;
+      min-width: 26px;
+      flex: 1;
+      background-image: linear-gradient(to right, #A1A1A2 0%, #A1A1A2 60%, transparent 40%, transparent 100%);
+      background-size: 10px 0.9px;
+      background-position: left bottom 4px;
+      background-repeat: repeat-x;
+    }
+    .info {
+      color: var(--black, #3D3938);
+      font-size: 17px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: normal;
+      @media (max-width: 1240px) {
+        font-size: 16px;
+      }
+    }
+  }
+  &__bottom {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    @media (max-width: 1240px) {
+      gap: 24px;
+    }
+    &-line {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      .name {
+        color: var(--black, #3D3938);
+        font-size: 18px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+        @media (max-width: 1240px) {
+          font-size: 17px;
+        }
+      }
+      .between {
+        display: none;
+      }
+      .info {
+        color: var(--black, #3D3938);
+        font-size: 24px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: normal;
+        @media (max-width: 1240px) {
+          font-size: 22px;
+        }
+      }
+    }
+  }
+  &__check {
+    padding-top: 12px;
+  }
+}
