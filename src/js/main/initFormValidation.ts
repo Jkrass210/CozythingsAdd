@@ -1,54 +1,55 @@
 import $ from 'jquery';
-import 'inputmask/dist/jquery.inputmask.js';
 
-export function initFormValidation(): void {
-  $('.js-phone-mask').inputmask('+7 999 999-99-99');
+function setError($input: JQuery<HTMLElement>, message?: string): void {
+  $input.addClass('error');
+
+  const $errorText = $input.next('.error-message');
+
+  if (!$errorText.length) return;
+
+  if (!$errorText.data('default-text')) {
+    $errorText.data('default-text', $errorText.text());
+  }
+
+  if (message) {
+    $errorText.text(message);
+  }
+}
+
+function clearError($input: JQuery<HTMLElement>): void {
+  $input.removeClass('error');
+
+  const $errorText = $input.next('.error-message');
+
+  if (!$errorText.length) return;
+
+  const defaultText = $errorText.data('default-text') as string | undefined;
+  if (defaultText) {
+    $errorText.text(defaultText);
+  }
+}
+
+function getFieldStringValue($input: JQuery<HTMLElement>): string {
+  const v = $input.val();
+  if (v == null) return '';
+  if (Array.isArray(v)) return v.join('');
+  return String(v);
+}
+
+function getNativeType(el: HTMLElement): string {
+  if (el instanceof HTMLInputElement) return el.type;
+  if (el instanceof HTMLSelectElement) return el.type;
+  return 'textarea';
+}
+
+let eventsBound = false;
+
+function bindFormValidationEvents(): void {
+  if (eventsBound) return;
+  eventsBound = true;
 
   const doc = $(document);
 
-  function setError($input: JQuery<HTMLElement>, message?: string): void {
-    $input.addClass('error');
-
-    const $errorText = $input.next('.error-message');
-
-    if (!$errorText.length) return;
-
-    if (!$errorText.data('default-text')) {
-      $errorText.data('default-text', $errorText.text());
-    }
-
-    if (message) {
-      $errorText.text(message);
-    }
-  }
-
-  function clearError($input: JQuery<HTMLElement>): void {
-    $input.removeClass('error');
-
-    const $errorText = $input.next('.error-message');
-
-    if (!$errorText.length) return;
-
-    const defaultText = $errorText.data('default-text') as string | undefined;
-    if (defaultText) {
-      $errorText.text(defaultText);
-    }
-  }
-
-  function getFieldStringValue($input: JQuery<HTMLElement>): string {
-    const v = $input.val();
-    if (v == null) return '';
-    if (Array.isArray(v)) return v.join('');
-    return String(v);
-  }
-
-  function getNativeType(el: HTMLElement): string {
-    if (el instanceof HTMLInputElement) return el.type;
-    if (el instanceof HTMLSelectElement) return el.type;
-    return 'textarea';
-  }
-
-  // Валидация файлов
   doc.on('change', '.js-file', function (this: HTMLInputElement) {
     const file = this.files?.[0];
 
@@ -57,9 +58,9 @@ export function initFormValidation(): void {
       return;
     }
 
-    const allowedTypes = ['image/jpeg', 'image/png'] as const;
+    const allowedTypes = ['image/jpeg', 'image/png'];
 
-    if (!allowedTypes.includes(file.type as (typeof allowedTypes)[number])) {
+    if (allowedTypes.indexOf(file.type) === -1) {
       $(this).addClass('error');
       this.value = '';
     } else {
@@ -67,7 +68,6 @@ export function initFormValidation(): void {
     }
   });
 
-  // Отправка формы
   doc.on('submit', '.js-form', function (this: HTMLFormElement, e: JQuery.Event) {
     let errors = 0;
     const $form = $(this);
@@ -163,4 +163,12 @@ export function initFormValidation(): void {
   doc.on('change', 'select.required', function (this: HTMLElement) {
     $(this).removeClass('error');
   });
+}
+
+/**
+ * Инициализация валидации форм.
+ * Безопасно вызывать повторно после AJAX: обработчики вешаются один раз.
+ */
+export function initFormValidation(): void {
+  bindFormValidationEvents();
 }

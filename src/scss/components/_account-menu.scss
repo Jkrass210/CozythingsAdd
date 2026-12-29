@@ -1,0 +1,59 @@
+.account-menu {
+  position: sticky;
+  top: 142px;
+  @media (max-width: 991px) {
+    position: static;
+    margin: 0 -16px;
+  }
+  &__list {
+    display: flex;
+    flex-direction: column;
+    @media (max-width: 991px) {
+      flex-direction: row;
+      gap: 8px;
+      padding: 0 16px;
+      overflow: auto;
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+      &::-webkit-scrollbar {
+        display: none;
+      }
+    }
+  }
+  &__link {
+    padding: 5px 24px;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    color: var(--black, #3D3938);
+    font-size: 17px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    background-color: var(--gray, #F5F5F5);
+    &.active {
+      color: var(--powder-20, #B5968C);
+    }
+    &:focus-visible,&:focus {
+      outline: none;
+    }
+    @media (min-width: 992px) {
+      &:focus-visible,&:hover {
+        color: var(--powder-20, #B5968C);
+      }
+    }
+    @media (max-width: 1240px) {
+      padding: 5px 16px;
+      height: 48px;
+      font-size: 16px;
+    }
+    @media (max-width: 991px) {
+      padding: 5px 12px;
+      height: 40px;
+      font-size: 15px;
+      flex-shrink: 0;
+      white-space: nowrap;
+    }
+  }
+}

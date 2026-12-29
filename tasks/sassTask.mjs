@@ -16,6 +16,8 @@ const { src, dest } = gulp;
 const paths = {
     critical: 'src/scss/critical.scss',
     async: 'src/scss/async.scss',
+    style2: 'src/scss/style2.scss',
+    style3: 'src/scss/style3.scss',
     output: 'dist/css',
     html: 'src/html/**/*.html',
     js: 'src/js/**/*.ts'
@@ -56,7 +58,29 @@ export function sassTask() {
             .pipe(dest(paths.output));
     };
 
-    return Promise.all([compileCritical(), compileAsync()])
+    const compileStyle2 = () => {
+        return src(paths.style2)
+            .pipe(plumber())
+            .pipe(sourcemaps.init())
+            .pipe(sass().on('error', sass.logError))
+            .pipe(postcss(postcssPlugins))
+            .pipe(rename('style2.css'))
+            .pipe(sourcemaps.write('.'))
+            .pipe(dest(paths.output));
+    };
+
+    const compileStyle3 = () => {
+        return src(paths.style3)
+            .pipe(plumber())
+            .pipe(sourcemaps.init())
+            .pipe(sass().on('error', sass.logError))
+            .pipe(postcss(postcssPlugins))
+            .pipe(rename('style3.css'))
+            .pipe(sourcemaps.write('.'))
+            .pipe(dest(paths.output));
+    };
+
+    return Promise.all([compileCritical(), compileAsync(), compileStyle2(), compileStyle3()])
         .then(() => {
             reloadBrowser(); // Перезагружаем браузер после компиляции
         });

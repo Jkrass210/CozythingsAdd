@@ -1,0 +1,20 @@
+.account-min-title {
+  margin-bottom: 20px;
+  color: var(--black, #3D3938);
+  font-family: "IBMPlexSans";
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 130%;
+  letter-spacing: 0.336px;
+  @media (max-width: 1240px) {
+    margin-bottom: 16px;
+    font-size: 20px;
+    letter-spacing: 0.308px;
+  }
+  @media (max-width: 991px) {
+    margin-bottom: 12px;
+    font-size: 16px;
+    letter-spacing: 0.28px;
+  }
+}

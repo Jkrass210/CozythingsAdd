@@ -1,0 +1,45 @@
+.box-personal-data {
+  display: flex;
+  flex-direction: column;
+  gap: 56px;
+  width: 500px;
+  max-width: 100%;
+  @media (max-width: 1240px) {
+    gap: 48px;
+  }
+  @media (max-width: 991px) {
+    width: 100%;
+    gap: 36px;
+  }
+  &__group-input {
+    margin-bottom: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    @media (max-width: 1240px) {
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+    @media (max-width: 991px) {
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+    .input-type-1 {
+      &__input {
+        height: 60px;
+        @media (max-width: 1240px) {
+          height: 56px;
+        }
+        @media (max-width: 991px) {
+          height: 52px;
+        }
+      }
+    }
+    .input-type-2 {
+      &__input {
+        height: 60px;
+        border: 1px solid var(--powder-20, #B5968C);
+      }
+    }
+  }
+}

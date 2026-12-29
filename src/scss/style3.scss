@@ -1,0 +1,22 @@
+@use "components/notice";
+
+.data-updated {
+  &__window {
+    @media (max-width: 991px) {
+      width: 328px;
+      padding: 36px 16px 36px 16px;
+    }
+  }
+  &__close {
+    @media (max-width: 991px) {
+      width: 36px;
+      height: 36px;
+      padding: 6px;
+    }
+  }
+  &__title {
+    @media (max-width: 991px) {
+      font-size: 20px;
+    }
+  }
+}

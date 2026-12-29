@@ -31,11 +31,14 @@ import {initTabs1} from "./main/initTabs1";
 import {initVideoIframeLoader} from "./main/initVideoIframeLoader";
 import {initCopyBox} from "./main/initCopyBox";
 import {initFormValidation} from "./main/initFormValidation";
+import {initPhoneMask, observePhoneMask} from "./main/initPhoneMask";
 import {initCookiesModal} from "./main/initCookiesModal";
 
 window.lazyLoadMedia = lazyLoadMedia;
 window.addPreloadToLCP = addPreloadToLCP;
 window.initSwiper = initSwiper;
+window.initFormValidation = initFormValidation;
+window.initPhoneMask = initPhoneMask;
 
 document.addEventListener('DOMContentLoaded', () => {
     lazyLoadMedia();
@@ -68,6 +71,8 @@ document.addEventListener('DOMContentLoaded', () => {
     initCopyBox();
 
     initFormValidation();
+    initPhoneMask();
+    observePhoneMask();
 
     // initNotyf();
     // initializeTabs();

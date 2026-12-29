@@ -18,7 +18,7 @@ export async function jsTask() {
     // Убедимся, что папка dist/js существует
     createFolderIfNotExists(outputDir);
 
-    return gulp.src(['src/js/start.ts', 'src/js/main.ts'])
+    return gulp.src(['src/js/start.ts', 'src/js/main.ts', 'src/js/main2.ts'])
         .pipe(gulpEsbuild({
             loader: { '.ts': 'ts' },
             bundle: true,

@@ -105,9 +105,23 @@ export function initGalleryModal() {
     });
 }
 
-// =======================
-// CREATE MODAL FUNCTION (без изменений)
-// =======================
+function activateClonedMedia(root: HTMLElement): void {
+    root.querySelectorAll<HTMLSourceElement>('source[data-srcset]').forEach((source) => {
+        source.srcset = source.dataset.srcset ?? '';
+        source.removeAttribute('data-srcset');
+    });
+
+    root.querySelectorAll<HTMLImageElement>('img').forEach((img) => {
+        if (img.dataset.src) {
+            img.src = img.dataset.src;
+            img.removeAttribute('data-src');
+        }
+
+        img.classList.remove('lazy-img');
+        img.removeAttribute('data-lazy-observed');
+    });
+}
+
 function createModal(sourceGallery: HTMLElement): HTMLElement {
     const modal = document.createElement('div');
     modal.className = 'modal-gallery';
@@ -130,6 +144,8 @@ function createModal(sourceGallery: HTMLElement): HTMLElement {
     clone.querySelectorAll('.js-trigger-gallery').forEach(el => {
         el.classList.remove('js-trigger-gallery');
     });
+
+    activateClonedMedia(clone);
 
     content.appendChild(closeBtn);
     content.appendChild(clone);

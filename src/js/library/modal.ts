@@ -18,6 +18,7 @@ class Modal {
         // Открытие модалки по кнопке
         this.openButtons.forEach((button: HTMLElement) => {
             button.addEventListener('click', (e: Event) => {
+                e.preventDefault();
                 const modalId = (button as HTMLElement).getAttribute('data-modal');
                 if (modalId) {
                     this.open(modalId);

@@ -8,6 +8,8 @@ declare global {
     lazyLoadMedia: (root?: ParentNode) => void;
     addPreloadToLCP: () => void;
     initSwiper: (root?: ParentNode) => void;
+    initFormValidation: () => void;
+    initPhoneMask: (root?: ParentNode) => void;
   }
 
   /** inputmask подключается глобально вместе с jQuery */
